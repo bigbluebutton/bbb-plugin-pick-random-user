@@ -3,7 +3,10 @@
   "pickRandomUserPlugin.modal.pickedUserView.title.currentUserPicked": "Sie wurden zufällig ausgewählt",
   "pickRandomUserPlugin.modal.pickedUserView.title.randomUserPicked": "Zufällig gewählter Teilnehmer",
   "pickRandomUserPlugin.modal.pickedUserView.backButton.label": "zurück",
+  "pickRandomUserPlugin.modal.pickedUserView.pickAgainButton.label": "Erneut wählen",
   "pickRandomUserPlugin.modal.pickedUserView.avatarImage.alternativeText": "Avatar von Teilnehmer {0}",
+  "pickRandomUserPlugin.modal.pickedUserView.title.participantPicked": "Teilnehmer gewählt!",
+  "pickRandomUserPlugin.modal.pickedUserView.closeButton.label": "Schließen",
   "pickRandomUserPlugin.modal.presenterView.optionSection.title": "Optionen",
   "pickRandomUserPlugin.modal.presenterView.optionSection.includeModeratorsLabel": "Moderatoren einbeziehen",
   "pickRandomUserPlugin.modal.presenterView.optionSection.includePresenterLabel": "Präsentator einbeziehen",
@@ -33,5 +36,7 @@
   "pickRandomUserPlugin.modal.presenterView.previouslyPickedSection.emptyState": "Noch kein Teilnehmer ausgewählt",
   "pickRandomUserPlugin.modal.presenterView.roleLabel.moderator": "Moderator",
   "pickRandomUserPlugin.modal.presenterView.roleLabel.presenter": "Präsentator",
+  "pickRandomUserPlugin.modal.closeDelayMessage": "Sie können dieses Fenster in {seconds} Sekunden schließen",
+  "pickRandomUserPlugin.modal.closeDelayMessageSingular": "Sie können dieses Fenster in {seconds} Sekunde schließen",
   "pickRandomUserPlugin.modal.closeDelayMessageMs": "Sie können dieses Fenster in {ms}ms schließen"
 }
